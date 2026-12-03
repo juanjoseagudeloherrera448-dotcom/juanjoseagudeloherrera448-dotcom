@@ -1,16 +1,26 @@
-## Hi there 👋
+🏳️‍🌈 ¡Hola! Soy Juan José Agudelo Herrera
+🌈 Soy gay, orgulloso de quien soy y parte de la comunidad LGBTQ+.
 
-<!--
-**juanjoseagudeloherrera448-dotcom/juanjoseagudeloherrera448-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creo firmemente que ser diferente no es una limitación, sino algo que nos hace únicos. Me identifico con orgullo como una persona gay y quiero que este espacio también represente mi identidad, libertad y autenticidad. ❤️
 
-Here are some ideas to get you started:
+💻 ¿Quién soy?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soy Juan José Agudelo Herrera, estudiante de programación, apasionado por la tecnología y con muchas ganas de aprender, crecer y construir mi futuro en el mundo del desarrollo de software.
+
+🚀 Sobre mí
+🏳️‍🌈 Gay y orgulloso de pertenecer a la comunidad LGBTQ+.
+👨‍💻 Estudiante de programación.
+💡 Interesado en la tecnología y el desarrollo de software.
+📚 En constante aprendizaje y crecimiento.
+🎯 Con ganas de alcanzar grandes metas como desarrollador.
+📂 Sobre este repositorio
+
+Este repositorio es una introducción a Git y GitHub, donde estaré compartiendo mis primeros ejercicios, prácticas, comandos y conocimientos adquiridos durante mi formación en programación.
+
+❤️ Mi mensaje
+
+No importa quién seas, de dónde vengas o a quién ames: todos tenemos derecho a aprender, crecer y cumplir nuestros sueños.
+
+Ser yo mismo es mi orgullo, y programar es parte de mi futuro.
+
+¡Bienvenidos a mi mundo! 💻🌈
